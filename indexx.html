@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>What We Offer – Section</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+
+    :root {
+      --red: #FF0033;
+      --red-dark: #CC0028;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'CeraPro', 'Plus Jakarta Sans', 'Nunito', sans-serif; }
+
+    /* ================================================
+       SECTION WRAPPER
+    ================================================ */
+    #what-we-offer {
+      background: #0d1b2a;
+      padding: 6rem 0;
+      overflow: hidden;
+    }
+
+    /* ── Heading block ── */
+    #what-we-offer .sec-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 1rem;
+    }
+    #what-we-offer .sec-tag::before {
+      content: '';
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--red);
+    }
+    #what-we-offer .sec-h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: #ffffff;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+    #what-we-offer .sec-h2 em {
+      font-style: normal;
+      color: var(--red);
+    }
+    #what-we-offer .sec-sub {
+      font-size: 1rem;
+      font-weight: 400;
+      color: rgba(255,255,255,0.42);
+      max-width: 500px;
+      line-height: 1.7;
+    }
+
+    /* ================================================
+       AISLE STRIP GRID
+    ================================================ */
+    .aisle-strip {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+      grid-template-rows: 340px;
+      gap: 3px;
+      max-width: 1320px;
+      margin: 3rem auto 0;
+      padding: 0 10px;
+    }
+
+    /* ── Cell base ── */
+    .aisle-cell {
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+    }
+
+    /* image */
+    .aisle-cell img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s cubic-bezier(.22,.68,0,1.1), filter 0.4s;
+      filter: brightness(0.58);
+    }
+    .aisle-cell:hover img {
+      transform: scale(1.07);
+      filter: brightness(0.42);
+    }
+
+    /* bottom gradient overlay */
+    .aisle-cell::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(5,5,5,0.88) 0%,
+        rgba(5,5,5,0.10) 50%,
+        transparent 100%
+      );
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* red bottom bar */
+    .aisle-cell::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--red);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.38s cubic-bezier(.22,.68,0,1.1);
+      z-index: 4;
+    }
+    .aisle-cell:hover::before              { transform: scaleX(1); }
+    .aisle-cell.aisle-featured::before     { transform: scaleX(1); }
+
+    /* ── Label ── */
+    .aisle-label {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 1.1rem 1.25rem 1.3rem;
+      z-index: 2;
+      transform: translateY(6px);
+      transition: transform 0.32s cubic-bezier(.22,.68,0,1.1);
+    }
+    .aisle-cell:hover .aisle-label            { transform: translateY(0); }
+    .aisle-cell.aisle-featured .aisle-label   { transform: translateY(0); }
+
+    /* title */
+    .aisle-label h4 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.3rem;
+      line-height: 1.2;
+    }
+    .aisle-cell.aisle-featured .aisle-label h4 { font-size: 1.4rem; }
+
+    /* subtitle — hidden, slides up on hover */
+    .aisle-label span {
+      display: block;
+      font-size: 0.73rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0);
+      transform: translateY(6px);
+      transition: color 0.28s ease 0.05s,
+                  transform 0.32s cubic-bezier(.22,.68,0,1.1) 0.05s;
+    }
+    .aisle-cell:hover .aisle-label span {
+      color: rgba(255,255,255,0.70);
+      transform: translateY(0);
+    }
+    .aisle-cell.aisle-featured .aisle-label span {
+      color: rgba(255,255,255,0.70);
+      transform: translateY(0);
+    }
+
+    /* ── Badge ── */
+    .aisle-badge {
+      position: absolute;
+      top: 16px; left: 16px;
+      z-index: 3;
+      background: var(--red);
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.8rem;
+      border-radius: 2px;
+    }
+
+    /* ================================================
+       RESPONSIVE
+    ================================================ */
+    @media (max-width: 991px) {
+      .aisle-strip {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 220px 220px 220px;
+      }
+      .aisle-cell:first-child { grid-column: 1 / 3; }
+    }
+    @media (max-width: 575px) {
+      .aisle-strip {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 180px 180px 180px;
+        padding: 0 1.1rem;
+      }
+      #what-we-offer { padding: 3rem 0; }
+    }
+
+  </style>
+</head>
+<body>
+
+<section id="what-we-offer">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <div class="sec-tag mx-auto justify-content-center">What We Offer</div>
+      <h2 class="sec-h2">A Destination, <em>Not Just a Store.</em></h2>
+      <p class="sec-sub mx-auto text-center">Premium grocery, artisan food, and everyday services — all under one roof.</p>
+    </div>
+
+    <div class="aisle-strip">
+
+      <div class="aisle-cell aisle-featured">
+        <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=1200&q=90" alt="Bakery"/>
+        <div class="aisle-badge">★ Most Popular</div>
+        <div class="aisle-label">
+          <h4>Bakery</h4>
+          <span>Freshly baked daily</span>
+        </div>
+      </div>
+
+      <div class="aisle-cell">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=90" alt="Premium Meat"/>
+        <div class="aisle-label">
+          <h4>Premium Meat</h4>
+          <span>Exclusively Prime Gourmet</span>
+        </div>
+      </div>
+
+      <div class="aisle-cell">
+        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&q=90" alt="Laundry"/>
+        <div class="aisle-label">
+          <h4>Laundry</h4>
+          <span>Coming Soon</span>
+        </div>
+      </div>
+
+      <div class="aisle-cell">
+        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=800&q=90" alt="Mobile Shop"/>
+        <div class="aisle-label">
+          <h4>Mobile Shop</h4>
+          <span>Coming Soon</span>
+        </div>
+      </div>
+
+      <div class="aisle-cell">
+        <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=800&q=90" alt="Cafe"/>
+        <div class="aisle-label">
+          <h4>Cafe</h4>
+          <span>Coming Soon</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

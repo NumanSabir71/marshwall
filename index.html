@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marshwall Superstore</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ========== PRELOADER HTML ========== -->
+  <div id="preloader">
+    <svg viewBox="0 0 711 435" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path class="icon-path" d="M267.242 175.869C268.096 176.021 268.427 176.021 268.703 176.131C273.998 178.184 278.823 177.247 283.359 173.981C288.199 170.482 291.88 165.921 294.707 160.809C300.566 150.213 306.04 139.41 311.693 128.704C312.355 127.45 312.507 126.279 311.79 124.956C307.047 116.137 302.345 107.277 297.602 98.4451C297.257 97.8113 296.678 97.3014 296.044 96.5436C295.451 97.3703 294.941 97.9215 294.596 98.5691C285.827 115.476 277.1 132.41 268.289 149.29C267.131 151.508 265.739 153.713 264.001 155.504C258.666 161.002 250.379 160.905 245.223 154.457C244.464 153.52 243.789 152.5 243.196 151.439C234.137 134.946 225.093 118.425 216.048 101.917C215.745 101.352 215.496 100.76 215 99.7265C216.103 99.947 216.806 99.9883 217.44 100.223C223.19 102.386 228.402 101.077 232.855 97.2463C235.309 95.1243 237.557 92.5201 239.184 89.7092C254.626 63.1295 269.889 35.5187 285.221 8.89769C286.048 7.46467 286.875 6.0041 287.937 4.76399C292.942 -1.11963 301.104 -1.58812 307.102 3.55144C309.597 5.68719 311.169 8.4292 312.603 11.309C321.662 29.5524 330.734 48.7443 339.82 66.9739C340.247 67.8282 340.758 68.6411 341.516 69.9915C342.316 68.9029 342.936 68.214 343.363 67.4286C352.601 50.2737 361.811 33.1051 371.022 15.9365C372.373 13.415 373.807 10.9347 375.075 8.37185C380.466 -2.52732 395.026 -2.45842 401.286 7.49C403.092 10.3698 404.484 13.5114 406.029 16.5566C419.678 43.5772 433.314 70.6115 446.978 97.6183C457.967 119.334 468.997 141.008 479.986 162.71C484.715 172.039 489.363 181.627 494.051 190.982C494.382 191.644 494.586 191.973 495 193.116C493.562 193.116 492.826 193.144 491.916 193.116C475.544 193.116 462.495 193.099 446.832 193.099C441.579 193.03 437.663 191.142 435.14 186.512C431.362 179.554 427.041 172.135 423.373 165.108C414.274 147.636 405.243 130.109 396.198 112.61C393.868 108.104 391.565 103.598 389.208 99.1203C388.684 98.1282 387.967 97.2325 386.96 95.7444C385.444 98.5553 384.216 100.719 383.1 102.937C379.225 110.598 375.447 118.314 371.504 125.934C370.594 127.698 370.649 129.09 371.532 130.853C381.004 149.744 392.278 170.573 401.681 189.492C402.108 190.36 402.823 191.793 403.416 193.13C401.681 193.13 400.923 193.13 400.013 193.13C385.687 193.336 371.348 193.055 357.023 193.207C352.748 193.248 347.458 190.103 345.087 186.465C344.522 185.597 343.791 184.812 342.757 183.53C341.819 185.087 341.102 186.121 340.523 187.251C333.753 200.602 327.025 213.982 320.228 227.32C317.429 232.804 312.603 235.753 306.674 235.987C300.87 236.221 296.223 233.3 293.535 228.064C284.904 211.336 276.397 194.526 267.862 177.757C267.628 177.288 267.531 176.751 267.242 175.828V175.869Z"/>
+      <g class="wordmark-group">
+        <path class="letter" d="M73.7174 262.992H78.9592V343.048H62.8764V301.114L43.1005 325.893H37.8587L18.0828 301.114V343.048H2V262.992H7.2418L40.4796 305.522L73.7174 262.992Z"/>
+        <path class="letter" d="M147.8 343.048L143.392 332.803H111.226L106.819 343.048H89.5444L124.688 262.992H130.049L165.074 343.048H147.8ZM137.793 319.579L127.309 293.013L116.826 319.579H137.793Z"/>
+        <path class="letter" d="M242.168 343.048H224.06L203.688 315.291H191.894V343.048H175.812V264.421H205.356C221.796 264.421 233.71 274.667 233.71 289.796C233.71 299.804 228.468 307.905 219.89 312.193L242.168 343.048ZM191.894 278.598V301.114H205.356C212.862 301.114 217.269 296.587 217.269 289.796C217.269 283.125 212.623 278.598 205.356 278.598H191.894Z"/>
+        <path class="letter" d="M245.952 327.085L257.031 318.745C262.154 325.774 267.753 330.182 276.331 330.182C283.36 330.182 287.529 326.846 287.529 321.485C287.529 316.839 285.027 315.171 277.522 311.717L269.064 307.904C257.031 302.543 250.003 295.753 250.003 285.269C250.003 271.807 261.201 262.992 276.093 262.992C288.125 262.992 297.179 268.829 302.063 277.883L291.103 286.342C287.053 280.266 282.049 277.288 276.093 277.288C270.493 277.288 266.324 280.028 266.324 284.912C266.324 289.082 268.825 290.988 275.497 293.966L284.432 297.897C297.655 303.735 303.85 310.287 303.85 320.89C303.85 335.305 292.056 344.478 276.331 344.478C262.988 344.478 252.028 337.687 245.952 327.085Z"/>
+        <path class="letter" d="M317.979 343.048V264.421H334.061V294.562H368.848V264.421H384.931V343.048H368.848V309.096H334.061V343.048H317.979Z"/>
+        <path class="letter" d="M496.306 264.421H514.176L482.725 344.478H477.483L455.563 295.157L433.524 344.478H428.282L396.831 264.421H414.701L432.213 310.883L452.823 262.992H458.184L478.794 310.644L496.306 264.421Z"/>
+        <path class="letter" d="M567.437 343.048L563.029 332.803H530.864L526.456 343.048H509.182L544.326 262.992H549.686L584.711 343.048H567.437ZM557.43 319.579L546.946 293.013L536.463 319.579H557.43Z"/>
+        <path class="letter" d="M595.449 343.048V264.421H611.532V328.514H645.961V343.048H595.449Z"/>
+        <path class="letter" d="M657.923 343.048V264.421H674.006V328.514H708.435V343.048H657.923Z"/>
+      </g>
+      <g class="submark-group">
+        <path class="letter-sub" d="M0 419.785L4.11442 416.726C9.07283 424.427 15.9302 429.386 25.1085 429.386C34.3924 429.386 40.9332 424.322 40.9332 416.198C40.6168 408.708 37.3463 406.493 28.0625 401.851L20.1501 398.053C11.3938 394.044 5.1694 390.14 4.74741 380.013C4.74741 369.357 13.9257 362.816 25.003 362.816C33.8649 362.816 41.3552 367.142 45.8917 373.894L41.7772 376.953C37.5573 371.045 31.7549 367.88 25.003 367.88C21.0996 367.88 17.6182 368.83 14.7697 370.834C11.9213 372.839 10.4443 375.793 10.4443 379.696C10.8663 387.081 14.4532 389.085 22.7876 393.2L30.5944 396.998C41.4607 402.062 46.6301 406.915 46.6301 416.093C46.6301 427.065 37.2408 434.555 25.003 434.555C14.4532 434.555 5.4859 428.964 0 419.785Z"/>
+        <path class="letter-sub" d="M63.0522 406.492V363.871H68.5381V406.703C68.5381 421.157 77.0835 429.385 89.8487 429.385C102.509 429.385 111.054 421.157 111.054 406.703V363.871H116.54V406.492C116.54 424.11 105.779 434.555 89.8487 434.555C73.7075 434.555 63.0522 424.11 63.0522 406.492Z"/>
+        <path class="letter-sub" d="M136.122 433.5V363.871H159.754C172.835 363.871 180.853 371.994 180.853 382.966C180.853 394.149 172.835 402.272 159.754 402.272H141.608V433.5H136.122ZM141.608 397.314H159.543C169.565 397.314 175.156 391.512 175.156 383.072C175.156 374.632 169.565 368.83 159.543 368.83H141.608V397.314Z"/>
+        <path class="letter-sub" d="M195.671 433.5V363.871H239.242V368.83H201.157V393.411H230.802V398.369H201.157V428.541H240.508V433.5H195.671Z"/>
+        <path class="letter-sub" d="M307.443 433.5H301.008L277.587 402.272H260.602V433.5H255.116V363.871H278.748C291.83 363.871 299.847 371.994 299.847 382.966C299.847 392.672 293.939 400.057 283.917 401.85L307.443 433.5ZM260.602 368.83V397.314H278.537C288.559 397.314 294.15 391.512 294.15 383.072C294.15 374.632 288.559 368.83 278.537 368.83H260.602Z"/>
+        <path class="letter-sub" d="M379.948 362.816H382.058V433.5H376.572V376.953L352.096 411.768H349.986L325.405 376.953V433.5H319.919V362.816H322.029L351.041 404.172L379.948 362.816Z"/>
+        <path class="letter-sub" d="M452.547 433.5L445.689 416.937H409.082L402.224 433.5H396.527L426.383 362.816H428.599L458.349 433.5H452.547ZM427.438 372.628L411.192 411.978H443.579L427.438 372.628Z"/>
+        <path class="letter-sub" d="M525.136 433.5H518.701L495.28 402.272H478.295V433.5H472.809V363.871H496.441C509.522 363.871 517.54 371.994 517.54 382.966C517.54 392.672 511.632 400.057 501.61 401.85L525.136 433.5ZM478.295 368.83V397.314H496.23C506.252 397.314 511.843 391.512 511.843 383.072C511.843 374.632 506.252 368.83 496.23 368.83H478.295Z"/>
+        <path class="letter-sub" d="M537.612 433.5V363.871H543.098V433.5H537.612ZM551.855 395.943L588.146 433.5H581.078L544.575 395.837L578.335 363.871H585.614L551.855 395.943Z"/>
+        <path class="letter-sub" d="M602.312 433.5V363.871H645.883V368.83H607.798V393.411H637.443V398.369H607.798V428.541H647.149V433.5H602.312Z"/>
+        <path class="letter-sub" d="M679.376 433.5V368.83H653.951V363.871H710.393V368.83H684.862V433.5H679.376Z"/>
+      </g>
+    </svg>
+  </div>
+
+
+  <!-- TOP TICKER -->
+  <div class="top-bar"><div class="ticker-wrap"><div class="ticker-track">
+    <span class="t-item"><span class="t-dot"></span> FREE delivery on orders over £60 within 3 miles</span>
+    <span class="t-item"><span class="t-dot"></span> 30% OFF all Fresh Bakery this week only</span>
+    <span class="t-item"><span class="t-dot"></span> Join Marshwall Rewards — earn points every shop</span>
+    <span class="t-item"><span class="t-dot"></span> New organic produce range now in store</span>
+    <span class="t-item"><span class="t-dot"></span> Members save 10% every Tuesday</span>
+    <span class="t-item"><span class="t-dot"></span> FREE delivery on orders over £60 within 3 miles</span>
+    <span class="t-item"><span class="t-dot"></span> 30% OFF all Fresh Bakery this week only</span>
+    <span class="t-item"><span class="t-dot"></span> Join Marshwall Rewards — earn points every shop</span>
+    <span class="t-item"><span class="t-dot"></span> New organic produce range now in store</span>
+    <span class="t-item"><span class="t-dot"></span> Members save 10% every Tuesday</span>
+  </div></div></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand nav-logo" href="#top">
+      <svg width="707" height="345" viewBox="0 0 707 345" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M655.923 343.048V264.421H672.006V328.514H706.435V343.048H655.923Z" fill="#010101" />
+        <path d="M593.449 343.048V264.421H609.532V328.514H643.961V343.048H593.449Z" fill="#010101" />
+        <path d="M565.437 343.048L561.029 332.803H528.864L524.456 343.048H507.182L542.326 262.992H547.686L582.711 343.048H565.437ZM555.43 319.579L544.946 293.013L534.463 319.579H555.43Z" fill="#010101" />
+        <path d="M494.306 264.421H512.176L480.725 344.478H475.483L453.563 295.157L431.524 344.478H426.282L394.831 264.421H412.701L430.213 310.883L450.823 262.992H456.184L476.794 310.644L494.306 264.421Z" fill="#010101" />
+        <path d="M315.979 343.048V264.421H332.061V294.562H366.848V264.421H382.931V343.048H366.848V309.096H332.061V343.048H315.979Z" fill="#010101" />
+        <path d="M243.952 327.085L255.031 318.745C260.154 325.774 265.753 330.182 274.331 330.182C281.36 330.182 285.529 326.846 285.529 321.485C285.529 316.839 283.027 315.171 275.522 311.717L267.064 307.904C255.031 302.543 248.003 295.753 248.003 285.269C248.003 271.807 259.201 262.992 274.093 262.992C286.125 262.992 295.179 268.829 300.063 277.883L289.103 286.342C285.053 280.266 280.049 277.288 274.093 277.288C268.493 277.288 264.324 280.028 264.324 284.912C264.324 289.082 266.825 290.988 273.497 293.966L282.432 297.897C295.655 303.735 301.85 310.287 301.85 320.89C301.85 335.305 290.056 344.478 274.331 344.478C260.988 344.478 250.028 337.687 243.952 327.085Z" fill="#010101" />
+        <path d="M240.168 343.048H222.06L201.688 315.291H189.894V343.048H173.812V264.421H203.356C219.796 264.421 231.71 274.667 231.71 289.796C231.71 299.804 226.468 307.905 217.89 312.193L240.168 343.048ZM189.894 278.598V301.114H203.356C210.862 301.114 215.269 296.587 215.269 289.796C215.269 283.125 210.623 278.598 203.356 278.598H189.894Z" fill="#010101" />
+        <path d="M145.8 343.048L141.392 332.803H109.226L104.819 343.048H87.5444L122.688 262.992H128.049L163.074 343.048H145.8ZM135.793 319.579L125.309 293.013L114.826 319.579H135.793Z" fill="#010101" />
+        <path d="M71.7174 262.992H76.9592V343.048H60.8764V301.114L41.1005 325.893H35.8587L16.0828 301.114V343.048H0V262.992H5.2418L38.4796 305.522L71.7174 262.992Z" fill="#010101" />
+        <path d="M265.242 175.869C266.096 176.021 266.427 176.021 266.703 176.131C271.998 178.184 276.823 177.247 281.359 173.981C286.199 170.482 289.88 165.921 292.707 160.809C298.566 150.213 304.04 139.41 309.693 128.704C310.355 127.45 310.507 126.279 309.79 124.956C305.047 116.137 300.345 107.277 295.602 98.4451C295.257 97.8113 294.678 97.3014 294.044 96.5436C293.451 97.3703 292.941 97.9215 292.596 98.5691C283.827 115.476 275.1 132.41 266.289 149.29C265.131 151.508 263.739 153.713 262.001 155.504C256.666 161.002 248.379 160.905 243.223 154.457C242.464 153.52 241.789 152.5 241.196 151.439C232.137 134.946 223.093 118.425 214.048 101.917C213.745 101.352 213.496 100.76 213 99.7265C214.103 99.947 214.806 99.9883 215.44 100.223C221.19 102.386 226.402 101.077 230.855 97.2463C233.309 95.1243 235.557 92.5201 237.184 89.7092C252.626 63.1295 267.889 35.5187 283.221 8.89769C284.048 7.46467 284.875 6.0041 285.937 4.76399C290.942 -1.11963 299.104 -1.58812 305.102 3.55144C307.597 5.68719 309.169 8.4292 310.603 11.309C319.662 29.5524 328.734 48.7443 337.82 66.9739C338.247 67.8282 338.758 68.6411 339.516 69.9915C340.316 68.9029 340.936 68.214 341.363 67.4286C350.601 50.2737 359.811 33.1051 369.022 15.9365C370.373 13.415 371.807 10.9347 373.075 8.37185C378.466 -2.52732 393.026 -2.45842 399.286 7.49C401.092 10.3698 402.484 13.5114 404.029 16.5566C417.678 43.5772 431.314 70.6115 444.978 97.6183C455.967 119.334 466.997 141.008 477.986 162.71C482.715 172.039 487.363 181.627 492.051 190.982C492.382 191.644 492.586 191.973 493 193.116C491.562 193.116 490.826 193.144 489.916 193.116C473.544 193.116 460.495 193.099 444.832 193.099C439.579 193.03 435.663 191.142 433.14 186.512C429.362 179.554 425.041 172.135 421.373 165.108C412.274 147.636 403.243 130.109 394.198 112.61C391.868 108.104 389.565 103.598 387.208 99.1203C386.684 98.1282 385.967 97.2325 384.96 95.7444C383.444 98.5553 382.216 100.719 381.1 102.937C377.225 110.598 373.447 118.314 369.504 125.934C368.594 127.698 368.649 129.09 369.532 130.853C379.004 149.744 390.278 170.573 399.681 189.492C400.108 190.36 400.823 191.793 401.416 193.13C399.681 193.13 398.923 193.13 398.013 193.13C383.687 193.336 369.348 193.055 355.023 193.207C350.748 193.248 345.458 190.103 343.087 186.465C342.522 185.597 341.791 184.812 340.757 183.53C339.819 185.087 339.102 186.121 338.523 187.251C331.753 200.602 325.025 213.982 318.228 227.32C315.429 232.804 310.603 235.753 304.674 235.987C298.87 236.221 294.223 233.3 291.535 228.064C282.904 211.336 274.397 194.526 265.862 177.757C265.628 177.288 265.531 176.751 265.242 175.828V175.869Z" fill="#FF0033" />
+      </svg>
+    </a>
+    
+    <button class="navbar-toggler" type="button" id="menuToggle" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navLinks">
+      <div class="d-lg-none text-end p-3">
+        <button type="button" class="btn-close-menu" id="closeMenu" aria-label="Close menu">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#fresh-aisles">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Departments</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#loyalty">Rewards</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav ms-lg-3"><i class="bi bi-geo-alt-fill"></i> Find Us</a>
+    </div>
+  </div>
+</nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-watermark">M</div>
+    <div class="hero-red-slice"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&q=90" alt="Store interior"/></div>
+    <div class="container"><div class="row"><div class="col-lg-6 hero-content">
+      <div class="hero-eyebrow fade-up d1"><span></span> Docklands' Favourite Superstore</div>
+      <h1 class="hero-h1 fade-up d2">Fresh.<br/><em class="accent">Local.</em><br/>Yours.</h1>
+      <p class="hero-p fade-up d3">Over 5,000 products, farm-fresh produce, and a team that genuinely cares — all under one roof in the heart of London's Docklands.</p>
+      <div class="hero-ctas fade-up d4">
+        <a href="#fresh-aisles" class="btn-primary-red"><i class="bi bi-basket2-fill"></i> Shop Categories</a>
+        <a href="#about" class="btn-ghost-white">Our Story <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="hero-pills fade-up d5">
+        <div class="h-pill"><i class="bi bi-star-fill"></i> 4.9 / 5 Rating</div>
+        <div class="h-pill"><i class="bi bi-clock-fill"></i> Open 7 Days</div>
+        <div class="h-pill"><i class="bi bi-award-fill"></i> Est. 1998</div>
+      </div>
+    </div></div></div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust-strip">
+    <!-- Desktop: normal row -->
+    <div class="container trust-strip-row reveal-group trust-strip-row-desktop">
+      <div class="col-md t-trust"><div class="t-trust-icon"><i class="bi bi-truck"></i></div><strong>Free &amp; Fast<br/>Delivery</strong></div>
+      <div class="col-md t-trust"><div class="t-trust-icon"><i class="bi bi-flower1"></i></div><strong>Flower<br/>Shop</strong></div>
+      <div class="col-md t-trust"><div class="t-trust-icon"><i class="bi bi-phone"></i></div><strong>Mobile<br/>Shop</strong></div>
+      <div class="col-md t-trust"><div class="t-trust-icon"><i class="bi bi-stack"></i></div><strong>Laundry<br/>Service</strong></div>
+      <div class="col-md t-trust"><div class="t-trust-icon"><i class="bi bi-p-square"></i></div><strong>Free Car<br/>Parking</strong></div>
+    </div>
+    <!-- Mobile: carousel (2 visible at a time, 3 pages) -->
+    <div class="trust-strip-carousel" id="tsCarousel">
+      <div class="ts-outer">
+        <button class="ts-arrow" id="tsPrev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+        <div class="ts-window">
+          <div class="ts-track" id="tsTrack">
+            <div class="ts-slide"><div class="t-trust-icon"><i class="bi bi-truck"></i></div><strong>Free &amp; Fast<br/>Delivery</strong></div>
+            <div class="ts-slide"><div class="t-trust-icon"><i class="bi bi-flower1"></i></div><strong>Flower<br/>Shop</strong></div>
+            <div class="ts-slide"><div class="t-trust-icon"><i class="bi bi-phone"></i></div><strong>Mobile<br/>Shop</strong></div>
+            <div class="ts-slide"><div class="t-trust-icon"><i class="bi bi-stack"></i></div><strong>Laundry<br/>Service</strong></div>
+            <div class="ts-slide"><div class="t-trust-icon"><i class="bi bi-p-square"></i></div><strong>Free Car<br/>Parking</strong></div>
+            <!-- Duplicate first for smooth loop -->
+            <div class="ts-slide"><div class="t-trust-icon"><i class="bi bi-truck"></i></div><strong>Free &amp; Fast<br/>Delivery</strong></div>
+          </div>
+        </div>
+        <button class="ts-arrow" id="tsNext" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about"><div class="container"><div class="row align-items-center gy-5">
+    <div class="col-lg-5 reveal from-left">
+      <div class="about-img-stack">
+        <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=1200&q=90" class="about-img-main" alt="Inside Marshwall"/>
+        <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=600&q=90" class="about-img-float" alt="Produce"/>
+        <div class="about-red-card"><strong>27</strong><span>Years Serving<br/>the Community</span></div>
+      </div>
+    </div>
+    <div class="col-lg-6 offset-lg-1 reveal from-right">
+      <div class="sec-tag">Our Story</div>
+      <h2 class="sec-h2">More than a superstore — <em>a community hub.</em></h2>
+      <p class="sec-sub mb-4">Founded in 1998 by the Marsh family, we've grown from a corner shop into the Docklands' go-to destination for quality groceries, fresh produce, and everyday essentials. We've never lost that neighbourhood spirit.</p>
+      <div class="about-feat"><div class="af-icon"><i class="bi bi-patch-check-fill"></i></div><div><h5>Uncompromising Freshness</h5><p>Every product handpicked to meet our strict freshness and quality standards.</p></div></div>
+      <div class="about-feat"><div class="af-icon"><i class="bi bi-grid-fill"></i></div><div><h5>5,000+ Products</h5><p>Grocery, produce, dairy, bakery, meat, household — everything in one place.</p></div></div>
+      <div class="about-feat"><div class="af-icon"><i class="bi bi-people-fill"></i></div><div><h5>40+ Friendly Staff</h5><p>Our team is always on hand — we still greet regulars by name.</p></div></div>
+      <div class="about-feat"><div class="af-icon"><i class="bi bi-tags-fill"></i></div><div><h5>Everyday Low Prices</h5><p>Competitive pricing and weekly deals that stretch every household budget.</p></div></div>
+    </div>
+  </div></div></section>
+
+
+  <section id="what-we-offer"><div class="container" bis_skin_checked="1">
+    <div class="text-center mb-5 reveal in-view" bis_skin_checked="1">
+      <div class="sec-tag mx-auto justify-content-center" bis_skin_checked="1">What We Offer</div>
+      <h2 class="sec-h2">A Destination, <em>Not Just a Store.</em></h2>
+      <p class="sec-sub mx-auto text-center">Premium grocery, artisan food, and everyday services — all under one roof.</p>
+    </div>
+    <div class="aisle-strip reveal scale-up">
+      <div class="aisle-cell aisle-featured"><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=1200&q=90" alt="Fresh fruits and vegetables"/><div class="aisle-badge">★ Most Popular</div><div class="aisle-label"><h4>Bakery</h4><span>Freshly baked daily</span></div></div>
+      <div class="aisle-cell"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=90" alt="In-store bakery"/><div class="aisle-label"><h4>Premium Meat</h4><span>Exclusively Prime Gourmet</span></div></div>
+      <div class="aisle-cell"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&q=90" alt="Meat and seafood"/><div class="aisle-label"><h4>Laundry</h4><span>Coming Soon</span></div></div>
+      <div class="aisle-cell"><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=800&q=90" alt="Dairy products"/><div class="aisle-label"><h4>Mobile Shop</h4><span>Coming Soon</span></div></div>
+      <div class="aisle-cell"><img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=800&q=90" alt="Grocery aisles"/><div class="aisle-label"><h4>Cafe</h4><span>Coming Soon</span></div></div>
+    </div>
+  </div></section>
+
+
+  <!-- FRESH FROM OUR AISLES -->
+  <section id="fresh-aisles">
+    <div class="container">
+      <!-- Desktop: split left/right -->
+      <div class="d-none d-md-flex justify-content-between align-items-end flex-wrap gap-3 reveal">
+        <div>
+          <div class="sec-tag sec-tag-soft-red"><span class="sec-tag-soft-red-line"></span>Shop Our Departments</div>
+          <h2 class="sec-h2 mb-0">Fresh from <em>every aisle.</em></h2>
+        </div>
+        <p class="sec-sub fresh-aisles-sub-desktop">5,000+ products across 8 departments — all under one roof.</p>
+      </div>
+      <!-- Mobile: centred -->
+      <div class="d-md-none text-center reveal">
+        <div class="sec-tag sec-tag-soft-red justify-content-center"><span class="sec-tag-soft-red-line"></span>Shop Our Departments</div>
+        <h2 class="sec-h2 fresh-aisles-h2-mobile">Fresh from <em>every aisle.</em></h2>
+        <p class="sec-sub fresh-aisles-sub-mobile">5,000+ products across 8 departments — all under one roof.</p>
+      </div>
+    </div>
+    
+  </section>
+
+  <!-- SHOP CATEGORIES -->
+  <section id="services"><div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="sec-tag mx-auto justify-content-center">Shop Departments</div>
+      <h2 class="sec-h2">Everything your home <em>needs.</em></h2>
+      <p class="sec-sub mx-auto text-center">Over 5,000 lines across every department — fresh, frozen, and everything in between.</p>
+    </div>
+    <!-- Desktop: 3 separate rows -->
+    <div class="cat-row-1 reveal-group d-none d-md-grid">
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🥦</span></div><h4>Fresh Fruits &amp; Vegetables</h4><p>Locally sourced, seasonal produce <br>delivered daily.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🛒</span></div><h4>Grocery &amp; Pantry</h4><p>Cereals, canned goods, pasta, sauces, <br>and all your staples.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🥛</span></div><h4>Dairy &amp; Eggs</h4><p>Milk, cheese, yoghurts, butter, <br>and free-range eggs.</p></div>
+    </div>
+    <div class="cat-row-2 reveal-group d-none d-md-grid">
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🍞</span></div><h4>In-Store Bakery</h4><p>Freshly baked loaves, pastries, and <br>cakes every morning.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🥩</span></div><h4>Meat &amp; Seafood</h4><p>Premium cuts from our butchery counter <br>and fresh fish daily.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🧹</span></div><h4>Household &amp; Cleaning</h4><p>Laundry, cleaning supplies, hygiene,<br> and more.</p></div>
+    </div>
+    <div class="cat-row-3 reveal-group d-none d-md-grid">
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>❄️</span></div><h4>Frozen Foods</h4><p>Ready meals, frozen veg, ice cream, <br>and convenience foods.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🍼</span></div><h4>Baby &amp; Kids</h4><p>Formula, baby food, nappies, and <br>children's snacks.</p></div>
+    </div>
+    <!-- Mobile: single flat 2-col grid -->
+    <div class="cat-mobile-grid d-md-none reveal-group">
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🥦</span></div><h4>Fresh Fruits &amp; Vegetables</h4><p>Locally sourced, seasonal produce delivered daily.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🛒</span></div><h4>Grocery &amp; Pantry</h4><p>Cereals, canned goods, pasta, sauces, and all your staples.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🥛</span></div><h4>Dairy &amp; Eggs</h4><p>Milk, cheese, yoghurts, butter, and free-range eggs.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🍞</span></div><h4>In-Store Bakery</h4><p>Freshly baked loaves, pastries, and cakes every morning.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🥩</span></div><h4>Meat &amp; Seafood</h4><p>Premium cuts from our butchery counter and fresh fish daily.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🧹</span></div><h4>Household &amp; Cleaning</h4><p>Laundry, cleaning supplies, hygiene, and more.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>❄️</span></div><h4>Frozen Foods</h4><p>Ready meals, frozen veg, ice cream, and convenience foods.</p></div>
+      <div class="cat-card reveal-item"><div class="cat-icon-wrap"><span>🍼</span></div><h4>Baby &amp; Kids</h4><p>Formula, baby food, nappies, and children's snacks.</p></div>
+    </div>
+  </div></section>
+
+  <!-- NUMBERS -->
+  <div id="numbers"><div class="container"><div class="num-row reveal-group">
+    <div class="nc reveal-item"><span class="nc-n" data-target="5000">0</span><span class="nc-l">Products Stocked</span></div>
+    <div class="nc reveal-item"><span class="nc-n" data-target="27">0</span><span class="nc-l">Years Trading</span></div>
+    <div class="nc reveal-item"><span class="nc-n" data-target="10">0</span><span class="nc-l">Thousand Customers</span></div>
+    <div class="nc reveal-item"><span class="nc-n" data-target="40">0</span><span class="nc-l">Team Members</span></div>
+    <div class="nc reveal-item"><span class="nc-n" data-target="98">0</span><span class="nc-l">% Satisfaction</span></div>
+  </div></div></div>
+
+  <!-- GALLERY -->
+  <section id="gallery"><div class="container">
+    <!-- Desktop -->
+    <div class="d-none d-md-flex justify-content-between align-items-end mb-5 flex-wrap gap-3 reveal">
+      <div><div class="sec-tag">Gallery</div><h2 class="sec-h2 mb-0">Step inside <em>Marshwall.</em></h2></div>
+      <p class="sec-sub gallery-sub-desktop">Bright aisles, fresh displays, a welcoming team — every single day.</p>
+    </div>
+    <!-- Mobile: centred -->
+    <div class="d-md-none text-center mb-4 reveal">
+      <div class="sec-tag justify-content-center">Gallery</div>
+      <h2 class="sec-h2 gallery-h2-mobile">Step inside <em>Marshwall.</em></h2>
+      <p class="sec-sub gallery-sub-mobile">Bright aisles, fresh displays, a welcoming team — every single day.</p>
+    </div>
+    <!-- Desktop bento grid -->
+    <div class="bento reveal scale-up d-none d-md-grid">
+      <div class="bento-item"><img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=800&q=90" alt="Store interior"/><div class="bento-label">In-Store</div><div class="bento-overlay"><span>Store Interior</span></div></div>
+      <div class="bento-item"><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=900&q=90" alt="Produce aisle"/><div class="bento-overlay"><span>Produce Aisle</span></div></div>
+      <div class="bento-item"><img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=800&q=90" alt="Checkout"/><div class="bento-overlay"><span>Fresh Fruit</span></div></div>
+      <div class="bento-item"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=90" alt="Fruit display"/><div class="bento-overlay"><span>Grocery</span></div></div>
+      <div class="bento-item"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900&q=90" alt="Bakery"/><div class="bento-overlay"><span>Bakery</span></div></div>
+      <div class="bento-item"><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=800&q=90" alt="Dairy"/><div class="bento-overlay"><span>Dairy Aisle</span></div></div>
+    </div>
+
+    <!-- Mobile carousel (hidden on md+) -->
+    <div class="gallery-carousel d-md-none reveal" id="galleryCarousel">
+      <div class="gc-track" id="gcTrack">
+        <div class="gc-slide"><img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=800&q=90" alt="Store interior"/><div class="bento-label">In-Store</div><div class="gc-caption">Store Interior</div></div>
+        <div class="gc-slide"><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=900&q=90" alt="Produce aisle"/><div class="gc-caption">Produce Aisle</div></div>
+        <div class="gc-slide"><img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=800&q=90" alt="Fresh Fruit"/><div class="gc-caption">Fresh Fruit</div></div>
+        <div class="gc-slide"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=90" alt="Fruit display"/><div class="gc-caption">Grocery</div></div>
+        <div class="gc-slide"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900&q=90" alt="Bakery"/><div class="gc-caption">Bakery</div></div>
+        <div class="gc-slide"><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=800&q=90" alt="Dairy"/><div class="gc-caption">Dairy Aisle</div></div>
+      </div>
+      <!-- Prev / Next arrows -->
+      <button class="gc-arrow gc-arrow--prev" id="gcPrev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+      <button class="gc-arrow gc-arrow--next" id="gcNext" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+
+    </div>
+  </div></section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials"><div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="sec-tag mx-auto justify-content-center">Customer Reviews</div>
+      <h2 class="sec-h2">Don't take our word for it.</h2>
+      <p class="sec-sub mx-auto text-center">What our regulars really think about shopping at Marshwall.</p>
+    </div>
+    <!-- Desktop: 3-column grid -->
+    <div class="row g-4 mb-5 reveal-group d-none d-md-flex">
+      <div class="col-md-4 reveal-item"><div class="tcard"><div class="tcard-stars">★★★★★</div><p class="tcard-text">"Marshwall is genuinely my favourite place to shop in London. The produce is always fresh and the prices are brilliant. Staff are so friendly too."</p><div class="tcard-author"><img src="https://images.unsplash.com/photo-1494790108755-2616b612b1ae?w=100&q=90" alt="Sarah"/><div><strong>Sarah T.</strong><span>Local resident, 6 years</span></div></div></div></div>
+      <div class="col-md-4 reveal-item"><div class="tcard tcard-featured"><div class="tcard-stars">★★★★★</div><p class="tcard-text">"The staff here are genuinely lovely — always helpful. The in-store bakery is absolutely divine. I stop in every single morning."</p><div class="tcard-author"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=90" alt="Marcus"/><div><strong>Marcus D.</strong><span>Rewards member, 3 years</span></div></div></div></div>
+      <div class="col-md-4 reveal-item"><div class="tcard"><div class="tcard-stars">★★★★☆</div><p class="tcard-text">"As a chef, I rely on Marshwall for my weekly shop. Their meat and seafood counter is on par with specialist butchers — at superstore prices."</p><div class="tcard-author"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=90" alt="Priya"/><div><strong>Priya K.</strong><span>Professional chef</span></div></div></div></div>
+    </div>
+
+    <!-- Mobile: carousel -->
+    <div class="tc-carousel d-md-none mb-5 reveal" id="tcCarousel">
+      <div class="tc-track" id="tcTrack">
+        <div class="tc-slide"><div class="tcard"><div class="tcard-stars">★★★★★</div><p class="tcard-text">"Marshwall is genuinely my favourite place to shop in London. The produce is always fresh and the prices are brilliant. Staff are so friendly too."</p><div class="tcard-author"><img src="https://images.unsplash.com/photo-1494790108755-2616b612b1ae?w=100&q=90" alt="Sarah"/><div><strong>Sarah T.</strong><span>Local resident, 6 years</span></div></div></div></div>
+        <div class="tc-slide"><div class="tcard tcard-featured"><div class="tcard-stars">★★★★★</div><p class="tcard-text">"The staff here are genuinely lovely — always helpful. The in-store bakery is absolutely divine. I stop in every single morning."</p><div class="tcard-author"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=90" alt="Marcus"/><div><strong>Marcus D.</strong><span>Rewards member, 3 years</span></div></div></div></div>
+        <div class="tc-slide"><div class="tcard"><div class="tcard-stars">★★★★☆</div><p class="tcard-text">"As a chef, I rely on Marshwall for my weekly shop. Their meat and seafood counter is on par with specialist butchers — at superstore prices."</p><div class="tcard-author"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=90" alt="Priya"/><div><strong>Priya K.</strong><span>Professional chef</span></div></div></div></div>
+      </div>
+      <button class="tc-arrow tc-arrow--prev" id="tcPrev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+      <button class="tc-arrow tc-arrow--next" id="tcNext" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+    </div>
+    <div class="text-center reveal">
+      <div class="rating-badge d-inline-flex">
+        <span class="rb-num">4.9</span>
+        <div><div class="rb-stars">★★★★★</div><div class="rb-label">Based on 1,200+ reviews</div></div>
+        <div class="rating-divider"></div>
+        <div class="rating-sources">Google · Trustpilot · Facebook</div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- LOYALTY -->
+  <section id="loyalty"><div class="container"><div class="row align-items-center gy-5">
+    <div class="col-lg-6 reveal from-left loyalty-col-front">
+      <div class="sec-tag sec-tag-soft-red"><span class="sec-tag-soft-red-line"></span>Marshwall Rewards</div>
+      <h2 class="sec-h2">Shop more, <em>earn more.</em></h2>
+      <p class="sec-sub mb-4">Join 8,000+ members already earning points on every purchase. Redeem for discounts, exclusive deals, and member-only perks.</p>
+      <div class="loyalty-step"><div class="ls-num">1</div><div><h5>Sign Up Free</h5><p>Create your account in-store or online in under 2 minutes.</p></div></div>
+      <div class="loyalty-step"><div class="ls-num">2</div><div><h5>Earn Points Every Shop</h5><p>1 point per £1 spent. Double points every Tuesday for members.</p></div></div>
+      <div class="loyalty-step"><div class="ls-num">3</div><div><h5>Redeem Your Rewards</h5><p>100 points = £1 off. No expiry date, no minimum redemption.</p></div></div>
+      <a href="#contact" class="btn-primary-red mt-2 loyalty-btn-alt"><i class="bi bi-gift-fill"></i> Join Marshwall Rewards</a>
+    </div>
+    <div class="col-lg-5 offset-lg-1 d-flex justify-content-center reveal from-right loyalty-col-front">
+      <div class="lcard-mock">
+        <div class="lc-top">
+          <div class="lc-logo-wrap">
+            <svg width="707" height="345" viewBox="0 0 707 345" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M655.923 343.048V264.421H672.006V328.514H706.435V343.048H655.923Z" fill="rgba(255,255,255,0.85)"/><path d="M593.449 343.048V264.421H609.532V328.514H643.961V343.048H593.449Z" fill="rgba(255,255,255,0.85)"/><path d="M565.437 343.048L561.029 332.803H528.864L524.456 343.048H507.182L542.326 262.992H547.686L582.711 343.048H565.437ZM555.43 319.579L544.946 293.013L534.463 319.579H555.43Z" fill="rgba(255,255,255,0.85)"/><path d="M494.306 264.421H512.176L480.725 344.478H475.483L453.563 295.157L431.524 344.478H426.282L394.831 264.421H412.701L430.213 310.883L450.823 262.992H456.184L476.794 310.644L494.306 264.421Z" fill="rgba(255,255,255,0.85)"/><path d="M315.979 343.048V264.421H332.061V294.562H366.848V264.421H382.931V343.048H366.848V309.096H332.061V343.048H315.979Z" fill="rgba(255,255,255,0.85)"/><path d="M243.952 327.085L255.031 318.745C260.154 325.774 265.753 330.182 274.331 330.182C281.36 330.182 285.529 326.846 285.529 321.485C285.529 316.839 283.027 315.171 275.522 311.717L267.064 307.904C255.031 302.543 248.003 295.753 248.003 285.269C248.003 271.807 259.201 262.992 274.093 262.992C286.125 262.992 295.179 268.829 300.063 277.883L289.103 286.342C285.053 280.266 280.049 277.288 274.093 277.288C268.493 277.288 264.324 280.028 264.324 284.912C264.324 289.082 266.825 290.988 273.497 293.966L282.432 297.897C295.655 303.735 301.85 310.287 301.85 320.89C301.85 335.305 290.056 344.478 274.331 344.478C260.988 344.478 250.028 337.687 243.952 327.085Z" fill="rgba(255,255,255,0.85)"/><path d="M240.168 343.048H222.06L201.688 315.291H189.894V343.048H173.812V264.421H203.356C219.796 264.421 231.71 274.667 231.71 289.796C231.71 299.804 226.468 307.905 217.89 312.193L240.168 343.048ZM189.894 278.598V301.114H203.356C210.862 301.114 215.269 296.587 215.269 289.796C215.269 283.125 210.623 278.598 203.356 278.598H189.894Z" fill="rgba(255,255,255,0.85)"/><path d="M145.8 343.048L141.392 332.803H109.226L104.819 343.048H87.5444L122.688 262.992H128.049L163.074 343.048H145.8ZM135.793 319.579L125.309 293.013L114.826 319.579H135.793Z" fill="rgba(255,255,255,0.85)"/><path d="M71.7174 262.992H76.9592V343.048H60.8764V301.114L41.1005 325.893H35.8587L16.0828 301.114V343.048H0V262.992H5.2418L38.4796 305.522L71.7174 262.992Z" fill="rgba(255,255,255,0.85)"/>
+              <path d="M265.242 175.869C266.096 176.021 266.427 176.021 266.703 176.131C271.998 178.184 276.823 177.247 281.359 173.981C286.199 170.482 289.88 165.921 292.707 160.809C298.566 150.213 304.04 139.41 309.693 128.704C310.355 127.45 310.507 126.279 309.79 124.956C305.047 116.137 300.345 107.277 295.602 98.4451C295.257 97.8113 294.678 97.3014 294.044 96.5436C293.451 97.3703 292.941 97.9215 292.596 98.5691C283.827 115.476 275.1 132.41 266.289 149.29C265.131 151.508 263.739 153.713 262.001 155.504C256.666 161.002 248.379 160.905 243.223 154.457C242.464 153.52 241.789 152.5 241.196 151.439C232.137 134.946 223.093 118.425 214.048 101.917C213.745 101.352 213.496 100.76 213 99.7265C214.103 99.947 214.806 99.9883 215.44 100.223C221.19 102.386 226.402 101.077 230.855 97.2463C233.309 95.1243 235.557 92.5201 237.184 89.7092C252.626 63.1295 267.889 35.5187 283.221 8.89769C284.048 7.46467 284.875 6.0041 285.937 4.76399C290.942 -1.11963 299.104 -1.58812 305.102 3.55144C307.597 5.68719 309.169 8.4292 310.603 11.309C319.662 29.5524 328.734 48.7443 337.82 66.9739C338.247 67.8282 338.758 68.6411 339.516 69.9915C340.316 68.9029 340.936 68.214 341.363 67.4286C350.601 50.2737 359.811 33.1051 369.022 15.9365C370.373 13.415 371.807 10.9347 373.075 8.37185C378.466 -2.52732 393.026 -2.45842 399.286 7.49C401.092 10.3698 402.484 13.5114 404.029 16.5566C417.678 43.5772 431.314 70.6115 444.978 97.6183C455.967 119.334 466.997 141.008 477.986 162.71C482.715 172.039 487.363 181.627 492.051 190.982C492.382 191.644 492.586 191.973 493 193.116C491.562 193.116 490.826 193.144 489.916 193.116C473.544 193.116 460.495 193.099 444.832 193.099C439.579 193.03 435.663 191.142 433.14 186.512C429.362 179.554 425.041 172.135 421.373 165.108C412.274 147.636 403.243 130.109 394.198 112.61C391.868 108.104 389.565 103.598 387.208 99.1203C386.684 98.1282 385.967 97.2325 384.96 95.7444C383.444 98.5553 382.216 100.719 381.1 102.937C377.225 110.598 373.447 118.314 369.504 125.934C368.594 127.698 368.649 129.09 369.532 130.853C379.004 149.744 390.278 170.573 399.681 189.492C400.108 190.36 400.823 191.793 401.416 193.13C399.681 193.13 398.923 193.13 398.013 193.13C383.687 193.336 369.348 193.055 355.023 193.207C350.748 193.248 345.458 190.103 343.087 186.465C342.522 185.597 341.791 184.812 340.757 183.53C339.819 185.087 339.102 186.121 338.523 187.251C331.753 200.602 325.025 213.982 318.228 227.32C315.429 232.804 310.603 235.753 304.674 235.987C298.87 236.221 294.223 233.3 291.535 228.064C282.904 211.336 274.397 194.526 265.862 177.757C265.628 177.288 265.531 176.751 265.242 175.828V175.869Z" fill="rgba(255,255,255,0.9)"/>
+            </svg>
+          </div>
+          <div class="lc-pts"><strong>2,450</strong><span>Points Balance</span></div>
+        </div>
+        <div class="lc-chip"></div>
+        <div class="lc-num">•••• •••• •••• 4821</div>
+        <div class="lc-bottom"><div class="lc-name">J. MARSH MEMBER</div><div class="lc-tier">GOLD TIER</div></div>
+      </div>
+    </div>
+  </div></div></section>
+
+  <!-- NEWSLETTER -->
+  <!-- CONTACT -->
+  <section id="contact"><div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="sec-tag mx-auto justify-content-center">Find &amp; Contact Us</div>
+      <h2 class="sec-h2">We're always <em>here for you.</em></h2>
+      <p class="sec-sub mx-auto text-center">Questions, feedback, or just want to visit — here's how to reach us.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 reveal from-left">
+        <div class="map-box map-box-custom">
+          <div class="map-box-overlay"></div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.689609260243!2d55.2663481!3d25.179956399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f69001909b46f%3A0x5f275c6d8693c006!2sFuture%20Tower%20Business%20Bay!5e0!3m2!1sen!2s!4v1775223015552!5m2!1sen!2s" width="100%" height="100%" class="map-iframe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="info-block"><div class="ib-icon"><i class="bi bi-geo-alt-fill"></i></div><div><strong>Address</strong><span><a href = "https://maps.app.goo.gl/5x3WyaWJT3NLiVvH7" target = "_blank" class="link-reset">Future Tower, Marasi Drive, Business Bay, Dubai</a></span></div></div>
+        <div class="info-block"><div class="ib-icon"><i class="bi bi-telephone-fill"></i></div><div><strong>Phone</strong><span><a href="tel:+9710543061084" class="link-reset">054 306 1084</a> &nbsp;·&nbsp; <a href="tel:+97143321182" class="link-reset">04 332 1182</a></span></div></div>
+        <div class="info-block"><div class="ib-icon"><i class="bi bi-envelope-fill"></i></div><div><strong>Email</strong><span><a href="/cdn-cgi/l/email-protection#f29a979e9e9db29f9380819a85939e9edc9397" class="link-reset"><span class="__cf_email__" data-cfemail="4b232e2727240b262a3938233c2a2727652a2e">[email&#160;protected]</span></a></span></div></div>
+        <div class="info-block"><div class="ib-icon"><i class="bi bi-clock-fill"></i></div><div><strong>Hours</strong><span>Open everyday 7:30 AM – 11:30 PM</span></div></div>
+      </div>
+      <div class="col-lg-8 reveal from-right">
+        <div class="form-box">
+          <h3>Send a Message</h3><p>We typically reply within 24 hours on business days.</p>
+          <div class="row g-3">
+            <div class="col-sm-6"><label class="form-label">First Name</label><input type="text" class="form-control" placeholder="Jane"/></div>
+            <div class="col-sm-6"><label class="form-label">Last Name</label><input type="text" class="form-control" placeholder="Smith"/></div>
+            <div class="col-sm-6"><label class="form-label">Email</label><input type="email" class="form-control" placeholder="jane@example.com"/></div>
+            <div class="col-sm-6"><label class="form-label">Phone (optional)</label><input type="tel" class="form-control" placeholder="+44 7700 000000"/></div>
+            <div class="col-12"><label class="form-label">Subject</label>
+              <select class="form-select"><option disabled selected>Choose a topic…</option><option>General Enquiry</option><option>Product / Stock Request</option><option>Deals &amp; Promotions</option><option>Rewards &amp; Loyalty</option><option>Bulk / Business Orders</option><option>Feedback or Complaint</option></select>
+            </div>
+            <div class="col-12"><label class="form-label">Message</label><textarea class="form-control" rows="4" placeholder="Write your message here…"></textarea></div>
+            <div class="col-12"><button type="button" class="btn-form">Send Message <i class="bi bi-send-fill"></i></button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- WHATSAPP ORDER CTA -->
+  <section id="whatsapp-order">
+    <!-- subtle dark grid overlay -->
+    <div class="wa-order-grid-overlay"></div>
+    <!-- dark vignette glow -->
+    <div class="wa-order-vignette"></div>
+
+    <div class="container wa-order-content">
+      <div class="text-center reveal">
+
+        <!-- eyebrow -->
+        <div class="wa-order-eyebrow">
+          <span class="wa-order-eyebrow-line"></span>
+          Now Available Online
+          
+        </div>
+
+        <!-- headline -->
+        <h2 class="wa-order-heading">
+          Order your groceries<br/>straight from WhatsApp.
+        </h2>
+
+        <!-- sub copy -->
+        <p class="wa-order-sub">
+          Can't make it in store? Message us on WhatsApp with your shopping list and we'll have your order ready for collection or delivery within 3 miles.
+        </p>
+
+        <!-- trust pills -->
+        <div class="wa-order-pills">
+          <div class="wa-order-pill">
+            <i class="bi bi-clock-fill"></i> Reply within 15 mins
+          </div>
+          <div class="wa-order-pill">
+            <i class="bi bi-truck"></i> Free delivery over £60
+          </div>
+          <div class="wa-order-pill">
+            <i class="bi bi-bag-check-fill"></i> 5,000+ products
+          </div>
+        </div>
+
+        <!-- Full-width black CTA button -->
+        <a href="https://wa.me/9710543061084?text=Hi%20Marshwall!%20I'd%20like%20to%20place%20an%20order%20please.%20Could%20you%20help%20me%20with%20what's%20available%3F%20%F0%9F%9B%92"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="wa-order-btn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.514 5.842L.057 23.428a.5.5 0 0 0 .614.614l5.638-1.461A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.823 9.823 0 0 1-5.006-1.367l-.359-.214-3.723.965.99-3.624-.234-.374A9.807 9.807 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+          </svg>
+          Order on WhatsApp
+          <i class="bi bi-arrow-up-right wa-order-btn-icon"></i>
+        </a>
+        <p class="wa-order-note">Opens WhatsApp in a new tab &nbsp;·&nbsp; Open everyday 7:30 AM – 11:30 PM</p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <!-- ══ NEWSLETTER BAND ══ -->
+    <div class="footer-news-band">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <!-- Left: label + heading + subtext -->
+          <div class="col-lg-5">
+            <p class="footer-news-kicker">Newsletter</p>
+            <h3 class="footer-news-title">Stay in the Loop</h3>
+            <p class="footer-news-sub">New arrivals, seasonal specials &amp; exclusive offers — no spam, just great food news.</p>
+          </div>
+          <!-- Right: input + button + note -->
+          <div class="col-lg-7">
+            <div class="footer-news-form">
+              <input type="email" placeholder="Enter your email address…"
+                class="footer-news-input"/>
+              <button type="button"
+                class="footer-news-btn">Subscribe</button>
+            </div>
+            <p class="footer-news-note">We respect your privacy. Unsubscribe at any time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- divider -->
+    <div class="footer-divider"></div>
+
+    <!-- ══ MAIN FOOTER ══ -->
+    <div class="container footer-main-wrap">
+    <div class="row g-5">
+      <div class="col-lg-5 reveal from-left">
+        <div class="foot-logo">
+          <svg width="707" height="345" viewBox="0 0 707 345" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M655.923 343.048V264.421H672.006V328.514H706.435V343.048H655.923Z" fill="rgba(255,255,255,0.75)"/><path d="M593.449 343.048V264.421H609.532V328.514H643.961V343.048H593.449Z" fill="rgba(255,255,255,0.75)"/><path d="M565.437 343.048L561.029 332.803H528.864L524.456 343.048H507.182L542.326 262.992H547.686L582.711 343.048H565.437ZM555.43 319.579L544.946 293.013L534.463 319.579H555.43Z" fill="rgba(255,255,255,0.75)"/><path d="M494.306 264.421H512.176L480.725 344.478H475.483L453.563 295.157L431.524 344.478H426.282L394.831 264.421H412.701L430.213 310.883L450.823 262.992H456.184L476.794 310.644L494.306 264.421Z" fill="rgba(255,255,255,0.75)"/><path d="M315.979 343.048V264.421H332.061V294.562H366.848V264.421H382.931V343.048H366.848V309.096H332.061V343.048H315.979Z" fill="rgba(255,255,255,0.75)"/><path d="M243.952 327.085L255.031 318.745C260.154 325.774 265.753 330.182 274.331 330.182C281.36 330.182 285.529 326.846 285.529 321.485C285.529 316.839 283.027 315.171 275.522 311.717L267.064 307.904C255.031 302.543 248.003 295.753 248.003 285.269C248.003 271.807 259.201 262.992 274.093 262.992C286.125 262.992 295.179 268.829 300.063 277.883L289.103 286.342C285.053 280.266 280.049 277.288 274.093 277.288C268.493 277.288 264.324 280.028 264.324 284.912C264.324 289.082 266.825 290.988 273.497 293.966L282.432 297.897C295.655 303.735 301.85 310.287 301.85 320.89C301.85 335.305 290.056 344.478 274.331 344.478C260.988 344.478 250.028 337.687 243.952 327.085Z" fill="rgba(255,255,255,0.75)"/><path d="M240.168 343.048H222.06L201.688 315.291H189.894V343.048H173.812V264.421H203.356C219.796 264.421 231.71 274.667 231.71 289.796C231.71 299.804 226.468 307.905 217.89 312.193L240.168 343.048ZM189.894 278.598V301.114H203.356C210.862 301.114 215.269 296.587 215.269 289.796C215.269 283.125 210.623 278.598 203.356 278.598H189.894Z" fill="rgba(255,255,255,0.75)"/><path d="M145.8 343.048L141.392 332.803H109.226L104.819 343.048H87.5444L122.688 262.992H128.049L163.074 343.048H145.8ZM135.793 319.579L125.309 293.013L114.826 319.579H135.793Z" fill="rgba(255,255,255,0.75)"/><path d="M71.7174 262.992H76.9592V343.048H60.8764V301.114L41.1005 325.893H35.8587L16.0828 301.114V343.048H0V262.992H5.2418L38.4796 305.522L71.7174 262.992Z" fill="rgba(255,255,255,0.75)"/>
+            <path d="M265.242 175.869C266.096 176.021 266.427 176.021 266.703 176.131C271.998 178.184 276.823 177.247 281.359 173.981C286.199 170.482 289.88 165.921 292.707 160.809C298.566 150.213 304.04 139.41 309.693 128.704C310.355 127.45 310.507 126.279 309.79 124.956C305.047 116.137 300.345 107.277 295.602 98.4451C295.257 97.8113 294.678 97.3014 294.044 96.5436C293.451 97.3703 292.941 97.9215 292.596 98.5691C283.827 115.476 275.1 132.41 266.289 149.29C265.131 151.508 263.739 153.713 262.001 155.504C256.666 161.002 248.379 160.905 243.223 154.457C242.464 153.52 241.789 152.5 241.196 151.439C232.137 134.946 223.093 118.425 214.048 101.917C213.745 101.352 213.496 100.76 213 99.7265C214.103 99.947 214.806 99.9883 215.44 100.223C221.19 102.386 226.402 101.077 230.855 97.2463C233.309 95.1243 235.557 92.5201 237.184 89.7092C252.626 63.1295 267.889 35.5187 283.221 8.89769C284.048 7.46467 284.875 6.0041 285.937 4.76399C290.942 -1.11963 299.104 -1.58812 305.102 3.55144C307.597 5.68719 309.169 8.4292 310.603 11.309C319.662 29.5524 328.734 48.7443 337.82 66.9739C338.247 67.8282 338.758 68.6411 339.516 69.9915C340.316 68.9029 340.936 68.214 341.363 67.4286C350.601 50.2737 359.811 33.1051 369.022 15.9365C370.373 13.415 371.807 10.9347 373.075 8.37185C378.466 -2.52732 393.026 -2.45842 399.286 7.49C401.092 10.3698 402.484 13.5114 404.029 16.5566C417.678 43.5772 431.314 70.6115 444.978 97.6183C455.967 119.334 466.997 141.008 477.986 162.71C482.715 172.039 487.363 181.627 492.051 190.982C492.382 191.644 492.586 191.973 493 193.116C491.562 193.116 490.826 193.144 489.916 193.116C473.544 193.116 460.495 193.099 444.832 193.099C439.579 193.03 435.663 191.142 433.14 186.512C429.362 179.554 425.041 172.135 421.373 165.108C412.274 147.636 403.243 130.109 394.198 112.61C391.868 108.104 389.565 103.598 387.208 99.1203C386.684 98.1282 385.967 97.2325 384.96 95.7444C383.444 98.5553 382.216 100.719 381.1 102.937C377.225 110.598 373.447 118.314 369.504 125.934C368.594 127.698 368.649 129.09 369.532 130.853C379.004 149.744 390.278 170.573 399.681 189.492C400.108 190.36 400.823 191.793 401.416 193.13C399.681 193.13 398.923 193.13 398.013 193.13C383.687 193.336 369.348 193.055 355.023 193.207C350.748 193.248 345.458 190.103 343.087 186.465C342.522 185.597 341.791 184.812 340.757 183.53C339.819 185.087 339.102 186.121 338.523 187.251C331.753 200.602 325.025 213.982 318.228 227.32C315.429 232.804 310.603 235.753 304.674 235.987C298.87 236.221 294.223 233.3 291.535 228.064C282.904 211.336 274.397 194.526 265.862 177.757C265.628 177.288 265.531 176.751 265.242 175.828V175.869Z" fill="#FF0033"/>
+          </svg>
+        </div>
+        <p class="foot-tagline">Your trusted neighbourhood superstore in the heart of Business Bay, Dubai.</p>
+        <div class="soc-row">
+          <a href="https://www.instagram.com/marshwall.ae/" target="_blank" rel="noopener" class="soc-btn"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.facebook.com/marshwall.ae" target="_blank" rel="noopener" class="soc-btn"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.tiktok.com/@marshwall.ae" target="_blank" rel="noopener" class="soc-btn"><i class="bi bi-tiktok"></i></a>
+          <a href="https://www.pinterest.com/marshwall_ae/" target="_blank" rel="noopener" class="soc-btn"><i class="bi bi-pinterest"></i></a>
+          <a href="https://x.com/Marshwall_ae" target="_blank" rel="noopener" class="soc-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.youtube.com/@marshwall_ae" target="_blank" rel="noopener" class="soc-btn"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3 reveal">
+        <p class="foot-h">Navigate</p>
+        <ul class="foot-links"><li><a href="#about">About Us</a></li><li><a href="#fresh-aisles">Shop</a></li><li><a href="#services">Departments</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#loyalty">Rewards</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div class="col-lg-4 reveal from-right">
+        <p class="foot-h">Contact</p>
+        <p class="footer-contact-item"><i class="bi bi-geo-alt-fill me-2 footer-contact-icon"></i><a href = "https://maps.app.goo.gl/5x3WyaWJT3NLiVvH7" target = "_blank" class="link-reset">Future Tower, Marasi Drive, Business Bay, Dubai</a></p>
+        <p class="footer-contact-item"><i class="bi bi-telephone-fill me-2 footer-contact-icon"></i><a href="tel:+9710543061084" class="link-reset">054 306 1084</a> &nbsp;·&nbsp; <a href="tel:+97143321182" class="link-reset">04 332 1182</a></p>
+        <p class="footer-contact-item footer-contact-item-last"><i class="bi bi-envelope-fill me-2 footer-contact-icon"></i><a href="/cdn-cgi/l/email-protection#3a525f5656557a575b4849524d5b5656145b5f" class="link-reset"><span class="__cf_email__" data-cfemail="5d35383131321d303c2f2e352a3c3131733c38">[email&#160;protected]</span></a></p>
+        <div class="footer-hours-box">
+          <p class="footer-hours-kicker">Opening Hours</p>
+          <p class="footer-hours-text">Open everyday: 7:30 AM – 11:30 PM</p>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2025 Marshwall Superstore. All rights reserved.</p>
+      
+    </div>
+    </div>
+  </div></footer>
+
+  <!-- ★ FAB: WhatsApp + Call (bottom-left) -->
+  <div class="fab-wrap" id="fabWrap">
+    <div class="fab-sub">
+      <!-- WhatsApp pill -->
+      <a class="fab-pill fab-pill--wa" href="https://wa.me/9710543061084" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <span class="fab-pill-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.514 5.842L.057 23.428a.5.5 0 0 0 .614.614l5.638-1.461A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.823 9.823 0 0 1-5.006-1.367l-.359-.214-3.723.965.99-3.624-.234-.374A9.807 9.807 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+          </svg>
+        </span>
+        <span class="fab-pill-text">
+          <strong>WhatsApp</strong>
+          <span>054 306 1084</span>
+        </span>
+      </a>
+      <!-- Call pill -->
+      <a class="fab-pill fab-pill--call" href="tel:+9710543061084" aria-label="Call us">
+        <span class="fab-pill-icon"><i class="bi bi-telephone-fill"></i></span>
+        <span class="fab-pill-text">
+          <strong>Call Us</strong>
+          <span>054 306 1084</span>
+        </span>
+      </a>
+    </div>
+    <button class="fab-btn" id="fabBtn" aria-label="Contact options" aria-expanded="false">
+      <span class="fab-ico fab-ico--open"><i class="bi bi-headset"></i></span>
+      <span class="fab-ico fab-ico--close"><i class="bi bi-x-lg"></i></span>
+      <span class="fab-ring"></span>
+    </button>
+  </div>
+
+  <!-- Back to top -->
+  <button class="btt-btn" id="bttBtn" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
